@@ -44,7 +44,7 @@ The site identity is derived from the public key, not from a random unrelated ad
 
 ```text
 fingerprint = BLAKE3(
-  "ZirohNeth site identity v1\\0" || public_key_40
+  "ZirohNeth site identity v1\0" || public_key_40
 )
 site_id = Bech32m(hrp = "zrh", data = fingerprint)
 ```
